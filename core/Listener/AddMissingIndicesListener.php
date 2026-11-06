@@ -241,5 +241,13 @@ class AddMissingIndicesListener implements IEventListener {
 			'authtoken_login_id_idx',
 			['login_id']
 		);
+
+		$event->replaceIndex(
+			'authtoken',
+			['authtoken_last_activity_idx', 'authtoken_last_activity_index'],
+			'authtoken_activity_login_idx',
+			['last_activity', 'login_id', 'id'],
+			false
+		);
 	}
 }
