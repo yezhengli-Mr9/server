@@ -47,4 +47,39 @@ export class NavigationHeaderPage {
 	navigationEntries(): Locator {
 		return this.popover().getByRole('menuitem')
 	}
+
+	editAppOrderButton(): Locator {
+		return this.popover().getByRole('button', { name: 'Edit app order' })
+	}
+
+	saveAppOrderButton(): Locator {
+		return this.popover().getByRole('button', { name: 'Save' })
+	}
+
+	cancelAppOrderButton(): Locator {
+		return this.popover().getByRole('button', { name: 'Cancel' })
+	}
+
+	resetAppOrderButton(): Locator {
+		return this.popover().getByRole('button', { name: 'Reset default app order' })
+	}
+
+	/**
+	 * True while edit mode has enabled dragging on the app grid.
+	 * Sortable keeps `disabled` set until the edit button is pressed.
+	 */
+	async isAppMenuDraggable(): Promise<boolean> {
+		return this.page.evaluate(() => {
+			const grid = document.querySelector('.app-menu__grid')
+			if (!grid) {
+				return false
+			}
+			const sortableKey = Object.keys(grid).find((key) => key.startsWith('Sortable'))
+			if (!sortableKey) {
+				return false
+			}
+			const sortable = (grid as unknown as Record<string, { option?: (name: string) => unknown }>)[sortableKey]
+			return sortable.option?.('disabled') === false
+		})
+	}
 }
