@@ -1,0 +1,19 @@
+[Tue Dec 15 04:44:01 2026] PHP 8.3.6 Development Server (http://127.0.0.1:8080) started
+[Tue Dec 15 04:44:01 2026] 127.0.0.1:56916 Accepted
+[Tue Dec 15 04:44:02 2026] 127.0.0.1:56916 [200]: GET /status.php
+[Tue Dec 15 04:44:02 2026] 127.0.0.1:56916 Closing
+[Tue Dec 15 04:44:02 2026] 127.0.0.1:56924 Accepted
+[Tue Dec 15 04:44:02 2026] 127.0.0.1:56924 [201]: MKCALENDAR /remote.php/dav/calendars/evidence/live-after-1797309838697855368/
+[Tue Dec 15 04:44:02 2026] 127.0.0.1:56924 Closing
+[Tue Dec 15 04:44:02 2026] 127.0.0.1:49998 Accepted
+[Tue Dec 15 04:44:03 2026] 127.0.0.1:49998 [201]: PUT /remote.php/dav/calendars/evidence/live-after-1797309838697855368/live-after-0-1797309838697855368.ics
+[Tue Dec 15 04:44:03 2026] 127.0.0.1:49998 Closing
+[Tue Dec 15 04:44:03 2026] 127.0.0.1:50014 Accepted
+[Tue Dec 15 04:44:03 2026] 127.0.0.1:50014 [201]: PUT /remote.php/dav/calendars/evidence/live-after-1797309838697855368/live-after-1-1797309838697855368.ics
+[Tue Dec 15 04:44:03 2026] 127.0.0.1:50014 Closing
+[Tue Dec 15 04:44:03 2026] 127.0.0.1:50028 Accepted
+[Tue Dec 15 04:44:04 2026] 127.0.0.1:50028 [201]: PUT /remote.php/dav/calendars/evidence/live-after-1797309838697855368/live-after-2-1797309838697855368.ics
+[Tue Dec 15 04:44:04 2026] 127.0.0.1:50028 Closing
+[Tue Dec 15 04:44:04 2026] 127.0.0.1:50042 Accepted
+[Tue Dec 15 04:44:04 2026] 127.0.0.1:50042 [201]: PUT /remote.php/dav/calendars/evidence/live-after-1797309838697855368/live-after-3-1797309838697855368.ics
+[Tue Dec 15 04:44:04 2026] 127.0.0.1:50042 Closing

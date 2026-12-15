@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Live CalDAV before</title><style>
+body {font:16px/1.5 Arial,sans-serif;margin:30px;color:#17212b;background:#f5f7fa}
+h1 {font-size:27px} table {width:100%;border-collapse:collapse;background:white;font-size:14px}
+td,th {padding:12px;border:1px solid #cbd5e1;text-align:left;overflow-wrap:anywhere}
+pre {background:#111827;color:#f8fafc;padding:20px;white-space:pre-wrap;font-size:13px}
+</style><h1>BEFORE: actual CalDAV requests and stored reminder times</h1>
+<p><b>UTC reminder incorrectly shifted; fallback controls preserved</b></p>
+<p>Azure Ubuntu 24.04 / PHP 8.3 / SQLite. Calendar timezone: Europe/Helsinki.
+Event: 2027-02-04 09:00; reminder: one hour before. Each calendar was created with authenticated MKCALENDAR (HTTP 201), then each event was sent through authenticated CalDAV PUT.</p>
+<p>PR: f0f0053f94; before service: 905defa66c. Same installation; only ReminderService.php changes.
+Recurring custom case verifies initial reminder creation, not later delivery. Values below are read from the real database, not mocked or manually supplied.</p>
+<table><tr><th>Case</th><th>Actual event input</th><th>PUT</th><th>Stored reminder (UTC)</th><th>Expected after (UTC)</th></tr><tr><td>Explicit UTC</td><td>DTSTART:20270204T090000Z</td><td>201</td><td>2027-02-04 06:00:00Z</td><td>2027-02-04 08:00:00Z</td></tr><tr><td>Outlook fallback</td><td>DTSTART;TZID=FLE Standard Time:20270204T090000</td><td>201</td><td>2027-02-04 06:00:00Z</td><td>2027-02-04 06:00:00Z</td></tr><tr><td>Embedded custom zone</td><td>DTSTART;TZID=Customized Time Zone:20270204T090000</td><td>201</td><td>2027-02-04 06:00:00Z</td><td>2027-02-04 06:00:00Z</td></tr><tr><td>Recurring custom zone</td><td>DTSTART;TZID=Customized Time Zone:20270204T090000</td><td>201</td><td>2027-02-04 06:00:00Z</td><td>2027-02-04 06:00:00Z</td></tr></table>
+<h2>Database evidence</h2><pre>PUT http://127.0.0.1:8080/remote.php/dav/calendars/evidence/live-before-1797309838697855368/live-before-0-1797309838697855368.ics -&gt; HTTP 201
+SELECT uid, notification_date, is_recurring FROM oc_calendar_reminders WHERE uid=&#x27;live-before-0-1797309838697855368&#x27;;
+live-before-0-1797309838697855368 | 1801720800 | 0
+UTC interpretation: 2027-02-04 06:00:00Z
+
+PUT http://127.0.0.1:8080/remote.php/dav/calendars/evidence/live-before-1797309838697855368/live-before-1-1797309838697855368.ics -&gt; HTTP 201
+SELECT uid, notification_date, is_recurring FROM oc_calendar_reminders WHERE uid=&#x27;live-before-1-1797309838697855368&#x27;;
+live-before-1-1797309838697855368 | 1801720800 | 0
+UTC interpretation: 2027-02-04 06:00:00Z
+
+PUT http://127.0.0.1:8080/remote.php/dav/calendars/evidence/live-before-1797309838697855368/live-before-2-1797309838697855368.ics -&gt; HTTP 201
+SELECT uid, notification_date, is_recurring FROM oc_calendar_reminders WHERE uid=&#x27;live-before-2-1797309838697855368&#x27;;
+live-before-2-1797309838697855368 | 1801720800 | 0
+UTC interpretation: 2027-02-04 06:00:00Z
+
+PUT http://127.0.0.1:8080/remote.php/dav/calendars/evidence/live-before-1797309838697855368/live-before-3-1797309838697855368.ics -&gt; HTTP 201
+SELECT uid, notification_date, is_recurring FROM oc_calendar_reminders WHERE uid=&#x27;live-before-3-1797309838697855368&#x27;;
+live-before-3-1797309838697855368 | 1801720800 | 1
+UTC interpretation: 2027-02-04 06:00:00Z</pre>
+<p>Capture timestamp (UTC): 2026-12-15T04:44:04.505818+00:00.
+Full requests, HTTP logs, and JSON results accompany this screenshot. No frontend UI change is claimed.</p></html>
