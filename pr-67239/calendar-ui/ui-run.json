@@ -1,0 +1,160 @@
+{
+  "capture_start_utc": "2026-12-15T05:10:28.515743+00:00",
+  "event_start_utc": "2026-12-15T06:20:00+00:00",
+  "expected_due_utc": "2026-12-15T05:20:00+00:00",
+  "phase": [],
+  "before_rows": [
+    [
+      "ui-custom-1797311428",
+      1797312000
+    ],
+    [
+      "ui-outlook-1797311428",
+      1797312000
+    ]
+  ],
+  "before_notifications": {
+    "ocs": {
+      "meta": {
+        "status": "ok",
+        "statuscode": 200,
+        "message": "OK"
+      },
+      "data": []
+    }
+  },
+  "after_rows": [
+    [
+      "ui-after-custom-1797311428",
+      1797312000
+    ],
+    [
+      "ui-after-outlook-1797311428",
+      1797312000
+    ],
+    [
+      "ui-after-utc-1797311428",
+      1797312000
+    ]
+  ],
+  "users": {
+    "before": "evidence",
+    "after": "evidence-after"
+  },
+  "comparison": "Separate test users, identical event inputs, same due time. Before service omits UTC reminder; after queues all three.",
+  "actual_dispatch_utc": "2026-12-15T05:20:03.619Z",
+  "notification_results": {
+    "before": {
+      "ocs": {
+        "meta": {
+          "status": "ok",
+          "statuscode": 200,
+          "message": "OK"
+        },
+        "data": [
+          {
+            "notification_id": 2,
+            "app": "dav",
+            "user": "evidence",
+            "datetime": "2026-12-15T05:20:03+00:00",
+            "object_type": "dav",
+            "object_id": "d8b43c7dbae8fb5d9e3686b1dbd0d3e9881d34bd8378bf2c386302c971b0b8f8",
+            "subject": "Custom timezone fallback (in 2 hours, 59 minutes)",
+            "message": "Calendar: Helsinki timezone checks\r\nDate: Tue, Dec 15, 2026, 8:20 AM - 9:20 AM (UTC)\r\nDescription: Review reproduction - Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          },
+          {
+            "notification_id": 1,
+            "app": "dav",
+            "user": "evidence",
+            "datetime": "2026-12-15T05:20:03+00:00",
+            "object_type": "dav",
+            "object_id": "9942ec23cfedf18f8cbc3a97666a61dab40aa201001f3d6740551e0f64594af8",
+            "subject": "Outlook timezone fallback (in 59 minutes)",
+            "message": "Calendar: Helsinki timezone checks\r\nDate: Tue, Dec 15, 2026, 8:20 AM - 9:20 AM (Europe/Kyiv)\r\nDescription: Review reproduction - Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          }
+        ]
+      }
+    },
+    "after": {
+      "ocs": {
+        "meta": {
+          "status": "ok",
+          "statuscode": 200,
+          "message": "OK"
+        },
+        "data": [
+          {
+            "notification_id": 5,
+            "app": "dav",
+            "user": "evidence-after",
+            "datetime": "2026-12-15T05:20:03+00:00",
+            "object_type": "dav",
+            "object_id": "9c9f5002e1c9495ee0aa2835b9723af5100eec286317bf877fc8808b61bb10a6",
+            "subject": "Custom timezone fallback (in 2 hours, 59 minutes)",
+            "message": "Calendar: Helsinki timezone checks\r\nDate: Tue, Dec 15, 2026, 8:20 AM - 9:20 AM (UTC)\r\nDescription: Review reproduction - Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          },
+          {
+            "notification_id": 4,
+            "app": "dav",
+            "user": "evidence-after",
+            "datetime": "2026-12-15T05:20:03+00:00",
+            "object_type": "dav",
+            "object_id": "66e97319a42ff654d4e1c5075680751765dd8b3797d22c4e322bbadf3b93b07a",
+            "subject": "Outlook timezone fallback (in 59 minutes)",
+            "message": "Calendar: Helsinki timezone checks\r\nDate: Tue, Dec 15, 2026, 8:20 AM - 9:20 AM (Europe/Kyiv)\r\nDescription: Review reproduction - Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          },
+          {
+            "notification_id": 3,
+            "app": "dav",
+            "user": "evidence-after",
+            "datetime": "2026-12-15T05:20:03+00:00",
+            "object_type": "dav",
+            "object_id": "1f1ca8a9d36ab3369a36bfe219bb22eaf4fb45d88ed40de5b3d1a5ba0e940997",
+            "subject": "UTC reminder - one hour before (in 59 minutes)",
+            "message": "Calendar: Helsinki timezone checks\r\nDate: Tue, Dec 15, 2026, 6:20 AM - 7:20 AM (UTC)\r\nDescription: Review reproduction - Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          }
+        ]
+      }
+    }
+  }
+}

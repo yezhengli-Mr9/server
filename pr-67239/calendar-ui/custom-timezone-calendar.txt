@@ -1,0 +1,142 @@
+Keyboard navigation help
+Skip to app navigation
+Skip to main content
+Calendar
+Apps, files, messages, and more
+Ctrl
+K
+Avatar of After fix — Online
+Event
+Today
+My calendars
+Personal
+Contact birthdays
+Helsinki timezone checks
+Meeting proposals
+A configured email address is required to use meeting proposals
+Appointment schedules
+To configure appointments, add your email address in personal settings.
+Trash bin
+Calendar settings
+Sun
+	
+Mon
+	
+Tue
+	
+Wed
+	
+Thu
+	
+Fri
+	
+Sat
+
+
+29
+	
+30
+	
+1
+	
+2
+	
+3
+	
+4
+	
+5
+
+
+6
+	
+7
+	
+8
+	
+9
+	
+10
+	
+11
+	
+12
+
+
+13
+	
+14
+	
+15
+8:20 AM
+Custom timezone fallback
+8:20 AM
+Outlook timezone fallback
+8:20 AM
+UTC reminder - one hour before
+	
+16
+	
+17
+	
+18
+	
+19
+
+
+20
+	
+21
+	
+22
+12:00 PM
+Example event - open me!
+	
+23
+	
+24
+	
+25
+	
+26
+
+
+27
+	
+28
+	
+29
+	
+30
+	
+31
+	
+1
+🎂 Leon Green (2000)
+	
+2
+
+
+3
+	
+4
+	
+5
+	
+6
+	
+7
+	
+8
+	
+9
+Helsinki timezone checks
+Custom timezone fallback
+Dec 15, 2026 8:20 AM
+Customized Time Zone
+Dec 15, 2026 9:20 AM
+Customized Time Zone
+Review reproduction - Europe/Helsinki calendar; reminder one hour before.
+an hour before the event starts
+More details
+Edit

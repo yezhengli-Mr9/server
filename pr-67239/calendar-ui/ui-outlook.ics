@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nextcloud Calendar UI evidence//EN
+BEGIN:VEVENT
+UID:ui-outlook-1797311428
+DTSTAMP:20261215T051028Z
+DTSTART;TZID=FLE Standard Time:20261215T082000
+DURATION:PT1H
+SUMMARY:Outlook timezone fallback
+DESCRIPTION:Review reproduction - Europe/Helsinki calendar; reminder one hour before.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Calendar reminder
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
