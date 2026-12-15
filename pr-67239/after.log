@@ -1,0 +1,22 @@
+Nextcloud server PR #67239: after
+Azure VM: vm-nextcloud-67239 / westus2
+PR revision: f0f0053f94e41c30db7dd6ad68a905dd858c128c
+Before service revision: 905defa66c7f099d2c58a2fbacdaf65b949d9f1b
+Comparison: same PR tests and environment; only ReminderService.php changes.
+Tue Dec 15 03:17:13 UTC 2026
+Operating system: Ubuntu 24.04.5 LTS
+PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)
+
+$ php -d memory_limit=512M lib/composer/bin/phpunit --fail-on-warning --fail-on-risky -c tests/phpunit-autotest.xml apps/dav/tests/unit/CalDAV/Reminder
+PHPUnit 11.5.56 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: /opt/nextcloud-evidence/server/tests/phpunit-autotest.xml
+
+................................................................. 65 / 91 ( 71%)
+..........................                                        91 / 91 (100%)
+
+Time: 00:01.544, Memory: 36.50 MB
+
+OK (91 tests, 791 assertions)
+PHPUNIT_EXIT_CODE=0

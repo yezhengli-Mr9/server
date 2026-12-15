@@ -1,0 +1,131 @@
+Nextcloud server PR #67239: before
+Azure VM: vm-nextcloud-67239 / westus2
+PR revision: f0f0053f94e41c30db7dd6ad68a905dd858c128c
+Before service revision: 905defa66c7f099d2c58a2fbacdaf65b949d9f1b
+Comparison: same PR tests and environment; only ReminderService.php changes.
+Tue Dec 15 03:17:11 UTC 2026
+Operating system: Ubuntu 24.04.5 LTS
+PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)
+
+$ php -d memory_limit=512M lib/composer/bin/phpunit --fail-on-warning --fail-on-risky -c tests/phpunit-autotest.xml apps/dav/tests/unit/CalDAV/Reminder
+PHPUnit 11.5.56 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: /opt/nextcloud-evidence/server/tests/phpunit-autotest.xml
+
+................................................FF.FFF...F....FF. 65 / 91 ( 71%)
+F....FFF.FF...............                                        91 / 91 (100%)
+
+Time: 00:01.626, Memory: 36.50 MB
+
+There were 14 failures:
+
+1) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC start" ('DTSTART:20230204T090000Z', 'TRIGGER:-PT1H', '2023-02-04T08:00:00Z')
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '0ff137ec6c33ba40be786e9417e48a33', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675537200, false): int does not match expected value.
+Failed asserting that 1675537200 matches expected 1675497600.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+2) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC TZID" ('DTSTART;TZID=UTC:20230204T090000', 'TRIGGER:-PT1H', '2023-02-04T08:00:00Z')
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'f2182bb7751ffbf1c49b9b84eca2c0e9', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675537200, false): int does not match expected value.
+Failed asserting that 1675537200 matches expected 1675497600.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+3) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC end" ('DTSTART:20230204T090000Z\nDTE...00000Z', 'TRIGGER;RELATED=END:-PT1H', '2023-02-04T09:00:00Z')
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'e3523fb86b4937f4897a17e1b1663b77', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675540800, false): int does not match expected value.
+Failed asserting that 1675540800 matches expected 1675501200.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+4) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC duration" ('DTSTART:20230204T090000Z\nDUR...N:PT2H', 'TRIGGER;RELATED=END:-PT1H', '2023-02-04T10:00:00Z')
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '9626fb3a8426634a80bb5215a970e045', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675544400, false): int does not match expected value.
+Failed asserting that 1675544400 matches expected 1675504800.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+5) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "absolute UTC trigger" ('DTSTART:20230204T090000', 'TRIGGER;VALUE=DATE-TIME:20230...80000Z', '2023-02-04T08:00:00Z')
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '7aba261363404171fe3de2e10866e86d', '8e901b405b1ff82b67f54d954d7d16d5', 'DISPLAY', false, 1675537200, false): int does not match expected value.
+Failed asserting that 1675537200 matches expected 1675497600.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+6) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating start UTC end" ('DTSTART:20230204T090000\nDTEN...00000Z', 'TRIGGER;RELATED=END:-PT1H', '2023-02-04T09:00:00Z')
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'b89bd5962164035cfacc067e4b7fd145', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675540800, false): int does not match expected value.
+Failed asserting that 1675540800 matches expected 1675501200.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+7) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired UTC alarm" ('DTSTART:20230204T090000Z', 'TRIGGER:-PT1H', null, '2023-02-04T08:30:00Z')
+OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '0ff137ec6c33ba40be786e9417e48a33', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675537200, false): int was not expected to be called.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+8) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating recurrence exception" ('DTSTART:20230204T090000\nRECU...090000', 'TRIGGER:-PT1H', '2023-02-04T19:00:00Z', '2023-02-04T10:00:00Z', true)
+Expectation failed for method name is "insertReminder" when invoked 1 time.
+Method was expected to be called 1 time, actually called 0 times.
+
+9) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating exception" ('DTSTART:20230204T090000\nRECU...090000', 'TRIGGER:-PT1H', null, '2023-02-04T07:00:00Z', true, 'Europe/Helsinki')
+OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', true, 1675501200, true, '405a575ec64330c104bce3e3101b39fe', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675490400, false): int was not expected to be called.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:258
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+
+10) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "floating occurrence" ('DTSTART:20230203T090000', '2023-02-04T10:00:00Z', '2023-02-03T19:00:00Z', '2023-02-04T19:00:00Z')
+OCA\DAV\CalDAV\Reminder\Backend::removeReminder(1): void was not expected to be called more than once.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:94
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:739
+
+11) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "UTC occurrence" ('DTSTART:20230203T090000Z', '2023-02-04T07:00:00Z', '2023-02-03T08:00:00Z', '2023-02-04T08:00:00Z')
+Failed asserting that 1675450800 is identical to 1675411200.
+
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:723
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:733
+
+12) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "expired UTC occurrence" ('DTSTART:20230203T090000Z', '2023-02-04T10:00:00Z', '2023-02-03T08:00:00Z', '2023-02-05T08:00:00Z')
+Failed asserting that 1675450800 is identical to 1675411200.
+
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:723
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:733
+
+13) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "unresolved timezone" ('DTSTART;TZID=Unresolvable Tim...090000', '2023-02-04T10:00:00Z', '2023-02-03T19:00:00Z', '2023-02-04T19:00:00Z')
+OCA\DAV\CalDAV\Reminder\Backend::removeReminder(1): void was not expected to be called more than once.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:94
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:739
+
+14) OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "custom timezone" ('DTSTART;TZID=Customized Time ...090000', '2023-02-04T10:00:00Z', '2023-02-03T19:00:00Z', '2023-02-04T19:00:00Z', 'BEGIN:VTIMEZONE\nTZID:Customi...MEZONE')
+OCA\DAV\CalDAV\Reminder\Backend::removeReminder(1): void was not expected to be called more than once.
+
+/opt/nextcloud-evidence/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:94
+/opt/nextcloud-evidence/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:739
+
+FAILURES!
+Tests: 91, Assertions: 761, Failures: 14.
+PHPUNIT_EXIT_CODE=1
