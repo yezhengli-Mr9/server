@@ -1,0 +1,5 @@
+Not committed to PR. Appended to provideAlarmTimeZones() only for this experiment:
+
+		$cases['EXPERIMENT Outlook FLE'] = ['DTSTART;TZID=FLE Standard Time:20230204T090000', 'TRIGGER:-PT1H', '2023-02-04T06:00:00Z', '2023-02-03T00:00:00Z', false, 'Europe/Helsinki'];
+		$cases['EXPERIMENT zoned start floating end'] = ["DTSTART;TZID=Europe/Vienna:20230204T090000\nDTEND:20230204T100000", 'TRIGGER;RELATED=END:-PT1H', '2023-02-04T20:00:00Z'];
+		$cases['EXPERIMENT floating start zoned end'] = ["DTSTART:20230204T090000\nDTEND;TZID=Europe/Vienna:20230204T100000", 'TRIGGER;RELATED=END:-PT1H', '2023-02-04T08:00:00Z'];

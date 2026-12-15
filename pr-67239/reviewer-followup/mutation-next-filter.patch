@@ -1,0 +1,4 @@
+Filtering-only experiment, not a PR change.
+Anchor: private function deleteOrProcessNext(
+- $diff = $now->diff($triggerTime);
++ $diff = $now->diff($valarm->getEffectiveTriggerTime());

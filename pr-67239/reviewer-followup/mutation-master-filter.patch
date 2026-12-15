@@ -1,0 +1,4 @@
+Filtering-only experiment, not a PR change.
+Anchor: while ($iterator->valid() && count($processedAlarms)
+- $diff = $now->diff($triggerTime);
++ $diff = $now->diff($valarm->getEffectiveTriggerTime());

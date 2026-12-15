@@ -1,0 +1,200 @@
+{
+  "pr": "f0f0053f94e41c30db7dd6ad68a905dd858c128c",
+  "upstream_service": "905defa66c7f099d2c58a2fbacdaf65b949d9f1b",
+  "started": "2026-12-15T06:19:00.002Z",
+  "event_start": "2026-12-15T07:25:00.000Z",
+  "due": "2026-12-15T06:25:00.000Z",
+  "calendar_timezone": "Europe/Helsinki",
+  "requests": [
+    {
+      "variant": "before",
+      "user": "evidence",
+      "uid": "review-before-utc-1797315540",
+      "path": "/remote.php/dav/calendars/evidence/review-1797315540/utc.ics",
+      "status": 201,
+      "dtstart": "DTSTART:20261215T072500Z"
+    },
+    {
+      "variant": "before",
+      "user": "evidence",
+      "uid": "review-before-outlook-1797315540",
+      "path": "/remote.php/dav/calendars/evidence/review-1797315540/outlook.ics",
+      "status": 201,
+      "dtstart": "DTSTART;TZID=FLE Standard Time:20261215T092500"
+    },
+    {
+      "variant": "before",
+      "user": "evidence",
+      "uid": "review-before-custom-1797315540",
+      "path": "/remote.php/dav/calendars/evidence/review-1797315540/custom.ics",
+      "status": 201,
+      "dtstart": "DTSTART;TZID=Customized Time Zone:20261215T092500"
+    },
+    {
+      "variant": "after",
+      "user": "review-after-1797315538",
+      "uid": "review-after-utc-1797315540",
+      "path": "/remote.php/dav/calendars/review-after-1797315538/review-1797315540/utc.ics",
+      "status": 201,
+      "dtstart": "DTSTART:20261215T072500Z"
+    },
+    {
+      "variant": "after",
+      "user": "review-after-1797315538",
+      "uid": "review-after-outlook-1797315540",
+      "path": "/remote.php/dav/calendars/review-after-1797315538/review-1797315540/outlook.ics",
+      "status": 201,
+      "dtstart": "DTSTART;TZID=FLE Standard Time:20261215T092500"
+    },
+    {
+      "variant": "after",
+      "user": "review-after-1797315538",
+      "uid": "review-after-custom-1797315540",
+      "path": "/remote.php/dav/calendars/review-after-1797315538/review-1797315540/custom.ics",
+      "status": 201,
+      "dtstart": "DTSTART;TZID=Customized Time Zone:20261215T092500"
+    }
+  ],
+  "rows": {
+    "before": [
+      [
+        "review-before-custom-1797315540",
+        1797315900
+      ],
+      [
+        "review-before-outlook-1797315540",
+        1797315900
+      ]
+    ],
+    "after": [
+      [
+        "review-after-custom-1797315540",
+        1797315900
+      ],
+      [
+        "review-after-outlook-1797315540",
+        1797315900
+      ],
+      [
+        "review-after-utc-1797315540",
+        1797315900
+      ]
+    ]
+  },
+  "notifications": {
+    "before": {
+      "ocs": {
+        "meta": {
+          "status": "ok",
+          "statuscode": 200,
+          "message": "OK"
+        },
+        "data": [
+          {
+            "notification_id": 2,
+            "app": "dav",
+            "user": "evidence",
+            "datetime": "2026-12-15T06:25:03+00:00",
+            "object_type": "dav",
+            "object_id": "5d3556a874a705672a5b74cfc77d2098cf7e4fa130dd3a184e21aa3bf2dfc697",
+            "subject": "Custom timezone reminder (in 2 hours, 59 minutes)",
+            "message": "Calendar: Helsinki review checks\r\nDate: Tue, Dec 15, 2026, 9:25 AM - 10:25 AM (UTC)\r\nDescription: Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          },
+          {
+            "notification_id": 1,
+            "app": "dav",
+            "user": "evidence",
+            "datetime": "2026-12-15T06:25:03+00:00",
+            "object_type": "dav",
+            "object_id": "e408042e6b5da8859eecf5dd1869f52abe7093f1e6f027106ef2855757f40ad7",
+            "subject": "Outlook fallback reminder (in 59 minutes)",
+            "message": "Calendar: Helsinki review checks\r\nDate: Tue, Dec 15, 2026, 9:25 AM - 10:25 AM (Europe/Kyiv)\r\nDescription: Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          }
+        ]
+      }
+    },
+    "after": {
+      "ocs": {
+        "meta": {
+          "status": "ok",
+          "statuscode": 200,
+          "message": "OK"
+        },
+        "data": [
+          {
+            "notification_id": 5,
+            "app": "dav",
+            "user": "review-after-1797315538",
+            "datetime": "2026-12-15T06:25:03+00:00",
+            "object_type": "dav",
+            "object_id": "eeaebf718fb7d3a89ab94bac26d7651a5f152a125da02dc8fb0601ca09c857b1",
+            "subject": "Custom timezone reminder (in 2 hours, 59 minutes)",
+            "message": "Calendar: Helsinki review checks\r\nDate: Tue, Dec 15, 2026, 9:25 AM - 10:25 AM (UTC)\r\nDescription: Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          },
+          {
+            "notification_id": 4,
+            "app": "dav",
+            "user": "review-after-1797315538",
+            "datetime": "2026-12-15T06:25:03+00:00",
+            "object_type": "dav",
+            "object_id": "2424b16b040f2b2d8b72de2659905e16ac0a5151d6d6c4948876b95f25f24dff",
+            "subject": "Outlook fallback reminder (in 59 minutes)",
+            "message": "Calendar: Helsinki review checks\r\nDate: Tue, Dec 15, 2026, 9:25 AM - 10:25 AM (Europe/Kyiv)\r\nDescription: Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          },
+          {
+            "notification_id": 3,
+            "app": "dav",
+            "user": "review-after-1797315538",
+            "datetime": "2026-12-15T06:25:03+00:00",
+            "object_type": "dav",
+            "object_id": "0f22f3c128e2b0be10d5413a7e29a7c37d7e75d093afb09ee92e5d600b2a1cba",
+            "subject": "UTC review reminder (in 59 minutes)",
+            "message": "Calendar: Helsinki review checks\r\nDate: Tue, Dec 15, 2026, 7:25 AM - 8:25 AM (UTC)\r\nDescription: Europe/Helsinki calendar; reminder one hour before.",
+            "link": "",
+            "subjectRich": "",
+            "subjectRichParameters": [],
+            "messageRich": "",
+            "messageRichParameters": [],
+            "icon": "http://127.0.0.1:8080/core/img/places/calendar.svg",
+            "shouldNotify": true,
+            "actions": []
+          }
+        ]
+      }
+    }
+  },
+  "note": "Separate test users and identical event inputs. Creation uses each service version; PR service dispatches all scheduled reminders at actual due time. No clocks or database values modified.",
+  "dispatch": "2026-12-15T06:25:03.702Z"
+}

@@ -1,0 +1,22 @@
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)
+Copyright (c) The PHP Group
+Zend Engine v4.3.6, Copyright (c) Zend Technologies
+    with Zend OPcache v8.3.6, Copyright (c), by Zend Technologies
+
+Calendar 6.7.1, force-enabled only for reproduction on server 36 development.
+Notifications development source archive SHA256: c1ba4d0d252a2aa93f3211da9e8cb06fe5c1523eb8c1f9098985a97fa1555a10
+Genuine application screenshots: no DOM changes, overlays, or compositing. No event popup overlaps the notification panels.
+Custom-zone relative-time/UTC wording is pre-existing and outside this scheduling fix.

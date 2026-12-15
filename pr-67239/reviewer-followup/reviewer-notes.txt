@@ -1,0 +1,51 @@
+Reviewer evidence notes
+
+PR: nextcloud/server#67239
+Tested head: f0f0053f94e41c30db7dd6ad68a905dd858c128c
+Comparison service: upstream 905defa66c7f099d2c58a2fbacdaf65b949d9f1b
+
+Committed Reminder suite:
+- 91 tests pass before experiments and after restoring both source files.
+- Replacing only the service with upstream gives 14 assertion failures.
+- Reverting only the exception filter gives 2 assertion failures.
+- Reverting only the master filter gives 1 assertion failure.
+- Reverting only the next-occurrence filter gives 3 assertion failures.
+- Each filter experiment starts from the original PR service; corrected
+  reminder storage is retained. The XML reports name each failing case.
+
+Extra tests are NOT committed tests:
+- FLE Standard Time creation in Europe/Helsinki expects 06:00Z and passes
+  with both services. The committed Windows-name case is Belarus Standard
+  Time, not FLE Standard Time.
+- Zoned DTSTART Europe/Vienna 2023-02-04 09:00 and floating DTEND 10:00,
+  calendar Pacific/Pago_Pago, RELATED=END:-PT1H: expected 20:00Z; actual
+  21:00Z with both services. This valid chronological case remains a
+  limitation outside the tested floating/UTC pairs fixed by this PR.
+- The reverse-direction exploratory fixture uses floating DTSTART 09:00
+  in Pacific/Pago_Pago and DTEND Europe/Vienna 10:00 on the same day. If
+  DTSTART is interpreted in the calendar zone, DTEND precedes DTSTART.
+  Its failure is retained in the raw logs but is NOT evidence of a valid
+  event regression. No claim is made that this fixture establishes a
+  second independent supported-input bug.
+
+Clear Calendar screenshots:
+- Same event inputs for isolated before/after test accounts.
+- Before-created events use the upstream service; after-created events
+  use the PR service. The PR service dispatches both accounts' already
+  scheduled reminders at the real wall-clock due time.
+- No clock changes, inserted mock notifications, database edits, DOM
+  overlays, compositing, or event popup obscuring the notification panel.
+- Before: Outlook and custom notifications; no UTC notification.
+- After: those controls plus the UTC notification.
+- The event editor/configuration is shown in separate screenshots.
+- Calendar 6.7.1 is force-enabled for this server 36 development revision.
+- Custom-zone notification timezone/relative-time wording remains an
+  existing limitation; the UI is not evidence that that text is fixed.
+
+Shared earlier live CalDAV evidence:
+cdb7220cfab9eeb49a1754c90c3b9675c6586681/pr-67239/live on the same fork
+retains the reviewer's February 2027 embedded VTIMEZONE reproduction and
+its recurring initial-reminder control. It does not show later delivery.
+
+All experiment data is confined to this evidence branch. PR source files
+and test fixtures were restored, and no new tests are claimed committed.

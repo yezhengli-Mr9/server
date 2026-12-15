@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="91" assertions="761" errors="0" failures="14" skipped="0" time="2.058536">
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" tests="11" assertions="22" errors="0" failures="0" skipped="0" time="1.861967">
+      <testcase name="testCleanRemindersForEvent" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="56" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="2" time="0.188877"/>
+      <testcase name="testCleanRemindersForCalendar" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="76" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="2" time="0.139668"/>
+      <testcase name="testRemoveReminder" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="96" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="2" time="0.187490"/>
+      <testcase name="testGetRemindersToProcess" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="116" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="3" time="0.197328"/>
+      <testcase name="testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="179" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="1" time="0.177716"/>
+      <testcase name="testGetAllScheduledRemindersForEvent" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="190" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="3" time="0.131623"/>
+      <testcase name="testInsertReminder" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="228" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="3" time="0.150452"/>
+      <testcase name="testUpdateReminder" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="267" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="3" time="0.196277"/>
+      <testcase name="testIsReminderMutedForPrincipalUsesCalendarColumnForOwner" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="294" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="1" time="0.142954"/>
+      <testcase name="testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="304" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="1" time="0.157627"/>
+      <testcase name="testIsReminderMutedForPrincipalReadsShareePropertyOverride" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/BackendTest.php" line="314" class="OCA\DAV\Tests\unit\CalDAV\Reminder\BackendTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.BackendTest" assertions="1" time="0.191956"/>
+    </testsuite>
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\AudioProviderTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/AudioProviderTest.php" tests="3" assertions="44" errors="0" failures="0" skipped="0" time="0.028524">
+      <testcase name="testNotSend" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/PushProviderTest.php" line="43" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\AudioProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.AudioProviderTest" assertions="5" time="0.018087"/>
+      <testcase name="testSend" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/PushProviderTest.php" line="69" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\AudioProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.AudioProviderTest" assertions="38" time="0.009370"/>
+      <testcase name="testNotificationType" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/AudioProviderTest.php" line="15" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\AudioProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.AudioProviderTest" assertions="1" time="0.001067"/>
+    </testsuite>
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\EmailProviderTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/EmailProviderTest.php" tests="3" assertions="143" errors="0" failures="0" skipped="0" time="0.031408">
+      <testcase name="testSendWithoutAttendees" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/EmailProviderTest.php" line="48" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\EmailProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.EmailProviderTest" assertions="39" time="0.021316"/>
+      <testcase name="testSendWithAttendeesWhenOwnerIsOrganizer" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/EmailProviderTest.php" line="133" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\EmailProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.EmailProviderTest" assertions="79" time="0.006943"/>
+      <testcase name="testSendWithAttendeesWhenOwnerIsAttendee" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/EmailProviderTest.php" line="234" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\EmailProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.EmailProviderTest" assertions="25" time="0.003149"/>
+    </testsuite>
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\PushProviderTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/PushProviderTest.php" tests="3" assertions="44" errors="0" failures="0" skipped="0" time="0.004945">
+      <testcase name="testNotificationType" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/PushProviderTest.php" line="39" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\PushProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.PushProviderTest" assertions="1" time="0.000798"/>
+      <testcase name="testNotSend" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/PushProviderTest.php" line="43" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\PushProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.PushProviderTest" assertions="5" time="0.001247"/>
+      <testcase name="testSend" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProvider/PushProviderTest.php" line="69" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\PushProviderTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProvider.PushProviderTest" assertions="38" time="0.002900"/>
+    </testsuite>
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" tests="6" assertions="10" errors="0" failures="0" skipped="0" time="0.006354">
+      <testcase name="testGetProviderForUnknownType" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" line="39" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProviderManagerTest" assertions="2" time="0.003386"/>
+      <testcase name="testGetProviderForUnRegisteredType" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" line="50" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProviderManagerTest" assertions="2" time="0.000456"/>
+      <testcase name="testGetProvider" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" line="57" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProviderManagerTest" assertions="1" time="0.000403"/>
+      <testcase name="testRegisterProvider" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" line="62" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProviderManagerTest" assertions="1" time="0.000260"/>
+      <testcase name="testRegisterBadProvider" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" line="71" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProviderManagerTest" assertions="2" time="0.001560"/>
+      <testcase name="testHasProvider" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotificationProviderManagerTest.php" line="78" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManagerTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotificationProviderManagerTest" assertions="2" time="0.000288"/>
+    </testsuite>
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" tests="7" assertions="29" errors="0" failures="0" skipped="0" time="0.008093">
+      <testcase name="testGetId" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="74" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="1" time="0.000873"/>
+      <testcase name="testGetName" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="78" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="1" time="0.000596"/>
+      <testcase name="testPrepareWrongApp" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="82" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="3" time="0.000896"/>
+      <testcase name="testPrepareWrongSubject" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="98" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="3" time="0.000454"/>
+      <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest::testPrepare" tests="2" assertions="18" errors="0" failures="0" skipped="0" time="0.001701">
+        <testcase name="testPrepare with data set #0" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="173" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="9" time="0.000928"/>
+        <testcase name="testPrepare with data set #1" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="173" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="9" time="0.000773"/>
+      </testsuite>
+      <testcase name="testPassedEvent" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/NotifierTest.php" line="218" class="OCA\DAV\Tests\unit\CalDAV\Reminder\NotifierTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.NotifierTest" assertions="3" time="0.003572"/>
+    </testsuite>
+    <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" tests="58" assertions="469" errors="0" failures="14" skipped="0" time="0.117245">
+      <testcase name="testOnCalendarObjectDelete" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="268" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="2" time="0.012723"/>
+      <testcase name="testOnCalendarObjectCreateSingleEntry" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="281" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.005199"/>
+      <testcase name="testOnCalendarObjectCreateNoDtstart" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="312" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.000632"/>
+      <testcase name="testOnCalendarObjectCreateSingleEntryWithRepeat" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="346" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="7" time="0.001462"/>
+      <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreateRepeatIsBounded" tests="5" assertions="5" errors="0" failures="0" skipped="0" time="0.011997">
+        <testcase name="testOnCalendarObjectCreateRepeatIsBounded with data set &quot;repeat without duration&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="388" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.001057"/>
+        <testcase name="testOnCalendarObjectCreateRepeatIsBounded with data set &quot;huge repeat with duration&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="388" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.004731"/>
+        <testcase name="testOnCalendarObjectCreateRepeatIsBounded with data set &quot;repeat above the limit&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="388" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.002801"/>
+        <testcase name="testOnCalendarObjectCreateRepeatIsBounded with data set &quot;repeat at the limit&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="388" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.002305"/>
+        <testcase name="testOnCalendarObjectCreateRepeatIsBounded with data set &quot;duration without repeat&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="388" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.001102"/>
+      </testsuite>
+      <testcase name="testOnCalendarObjectCreateRecurringEntry" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="405" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.002103"/>
+      <testcase name="testOnCalendarObjectCreateEmpty" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="432" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.002267"/>
+      <testcase name="testOnCalendarObjectCreateAllDayWithNullTimezone" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="446" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="16" time="0.001516"/>
+      <testcase name="testOnCalendarObjectCreateAllDayWithBlankTimezone" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="473" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="16" time="0.001442"/>
+      <testcase name="testOnCalendarObjectCreateAllDayWithTimezone" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="500" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="16" time="0.001813"/>
+      <testcase name="testOnCalendarObjectCreateRecurringEntryWithRepeat" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="527" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="10" time="0.001975"/>
+      <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone" tests="22" assertions="214" errors="0" failures="9" skipped="0" time="0.036893">
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;UTC start&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="11" time="0.002772">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC start"
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '0ff137ec6c33ba40be786e9417e48a33', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675537200, false): int does not match expected value.
+Failed asserting that 1675537200 matches expected 1675497600.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;UTC TZID&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="11" time="0.001851">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC TZID"
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'f2182bb7751ffbf1c49b9b84eca2c0e9', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675537200, false): int does not match expected value.
+Failed asserting that 1675537200 matches expected 1675497600.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;Etc/UTC TZID&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.002445"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;UTC end&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="11" time="0.001728">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC end"
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'e3523fb86b4937f4897a17e1b1663b77', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675540800, false): int does not match expected value.
+Failed asserting that 1675540800 matches expected 1675501200.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;UTC duration&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="11" time="0.002040">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC duration"
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '9626fb3a8426634a80bb5215a970e045', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675544400, false): int does not match expected value.
+Failed asserting that 1675544400 matches expected 1675504800.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;absolute UTC trigger&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="11" time="0.001357">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "absolute UTC trigger"
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '7aba261363404171fe3de2e10866e86d', '8e901b405b1ff82b67f54d954d7d16d5', 'DISPLAY', false, 1675537200, false): int does not match expected value.
+Failed asserting that 1675537200 matches expected 1675497600.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;floating start&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001335"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;floating end&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001329"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;UTC start floating end&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001475"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;floating start UTC end&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="11" time="0.001345">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating start UTC end"
+Expectation failed for method name is "insertReminder" when invoked 1 time
+Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'b89bd5962164035cfacc067e4b7fd145', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675540800, false): int does not match expected value.
+Failed asserting that 1675540800 matches expected 1675501200.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;floating duration&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001249"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;all-day start&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001307"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;explicit event timezone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001545"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;Windows event timezone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.005237"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;expired UTC alarm&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.001212">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired UTC alarm"
+OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, '0ff137ec6c33ba40be786e9417e48a33', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675537200, false): int was not expected to be called.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;floating recurrence exception&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.000921">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating recurrence exception"
+Expectation failed for method name is "insertReminder" when invoked 1 time.
+Method was expected to be called 1 time, actually called 0 times.</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;expired floating master&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.000977"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;expired floating exception&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.001413">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating exception"
+OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', true, 1675501200, true, '405a575ec64330c104bce3e3101b39fe', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675490400, false): int was not expected to be called.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:258
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656</failure>
+        </testcase>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;expired UTC exception&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.000903"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;Europe/Kiev&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001375"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;Customized Time Zone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001603"/>
+        <testcase name="testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set &quot;Unresolvable Time Zone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="618" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001473"/>
+      </testsuite>
+      <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone" tests="6" assertions="18" errors="0" failures="5" skipped="0" time="0.012249">
+        <testcase name="testProcessRemindersPreservesRecurringAlarmTimeZone with data set &quot;floating occurrence&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="682" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.002182">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "floating occurrence"
+OCA\DAV\CalDAV\Reminder\Backend::removeReminder(1): void was not expected to be called more than once.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:94
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:739</failure>
+        </testcase>
+        <testcase name="testProcessRemindersPreservesRecurringAlarmTimeZone with data set &quot;UTC occurrence&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="682" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.001463">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "UTC occurrence"
+Failed asserting that 1675450800 is identical to 1675411200.
+
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:723
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:733</failure>
+        </testcase>
+        <testcase name="testProcessRemindersPreservesRecurringAlarmTimeZone with data set &quot;expired UTC occurrence&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="682" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="1" time="0.001344">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "expired UTC occurrence"
+Failed asserting that 1675450800 is identical to 1675411200.
+
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:723
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:733</failure>
+        </testcase>
+        <testcase name="testProcessRemindersPreservesRecurringAlarmTimeZone with data set &quot;explicit event timezone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="682" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.002557"/>
+        <testcase name="testProcessRemindersPreservesRecurringAlarmTimeZone with data set &quot;unresolved timezone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="682" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.002336">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "unresolved timezone"
+OCA\DAV\CalDAV\Reminder\Backend::removeReminder(1): void was not expected to be called more than once.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:94
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:739</failure>
+        </testcase>
+        <testcase name="testProcessRemindersPreservesRecurringAlarmTimeZone with data set &quot;custom timezone&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="682" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.002366">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersPreservesRecurringAlarmTimeZone with data set "custom timezone"
+OCA\DAV\CalDAV\Reminder\Backend::removeReminder(1): void was not expected to be called more than once.
+
+/opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:94
+/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:739</failure>
+        </testcase>
+      </testsuite>
+      <testcase name="testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="742" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="17" time="0.001661"/>
+      <testcase name="testProcessReminders" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="775" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="34" time="0.006174"/>
+      <testcase name="testProcessRemindersSkipsMutedRecipient" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="984" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="8" time="0.001542"/>
+      <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersRecipientsByClassification" tests="3" assertions="35" errors="0" failures="0" skipped="0" time="0.004561">
+        <testcase name="testProcessRemindersRecipientsByClassification with data set &quot;public&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1044" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001565"/>
+        <testcase name="testProcessRemindersRecipientsByClassification with data set &quot;confidential&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1044" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="13" time="0.001632"/>
+        <testcase name="testProcessRemindersRecipientsByClassification with data set &quot;private&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1044" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="9" time="0.001365"/>
+      </testsuite>
+      <testcase name="testProcessRemindersContinuesAfterFailingReminder" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1126" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="14" time="0.001458"/>
+      <testsuite name="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest::testProcessRemindersOutdated" tests="7" assertions="32" errors="0" failures="0" skipped="0" time="0.007559">
+        <testcase name="testProcessRemindersOutdated with data set &quot;event ended a day ago&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="5" time="0.000965"/>
+        <testcase name="testProcessRemindersOutdated with data set &quot;event ended more than a day ago&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.000929"/>
+        <testcase name="testProcessRemindersOutdated with data set &quot;due a day ago, after the event ended&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="5" time="0.000930"/>
+        <testcase name="testProcessRemindersOutdated with data set &quot;due more than a day ago, after the event ended&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.000898"/>
+        <testcase name="testProcessRemindersOutdated with data set &quot;occurrence has not ended yet&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="5" time="0.001465"/>
+        <testcase name="testProcessRemindersOutdated with data set &quot;event in its own timezone without an end&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="4" time="0.001159"/>
+        <testcase name="testProcessRemindersOutdated with data set &quot;all-day event without an end&quot;" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1240" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="5" time="0.001212"/>
+      </testsuite>
+      <testcase name="testProcessRemindersReschedulesOutdatedOccurrence" file="/opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php" line="1282" class="OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderServiceTest" classname="OCA.DAV.Tests.unit.CalDAV.Reminder.ReminderServiceTest" assertions="15" time="0.002020"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

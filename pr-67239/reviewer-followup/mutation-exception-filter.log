@@ -1,0 +1,130 @@
+$ php -d memory_limit=512M lib/composer/bin/phpunit --fail-on-warning --fail-on-risky --colors=never --testdox --log-junit /opt/reviewer/evidence/mutation-exception-filter.xml -c tests/phpunit-autotest.xml apps/dav/tests/unit/CalDAV/Reminder
+PHPUnit 11.5.56 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: /opt/reviewer/server/tests/phpunit-autotest.xml
+
+...............................................................F. 65 / 91 ( 71%)
+F.........................                                        91 / 91 (100%)
+
+Time: 00:02.140, Memory: 38.50 MB
+
+Audio Provider (OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\AudioProvider)
+ ✔ Not send
+ ✔ Send
+ ✔ Notification type
+
+Backend (OCA\DAV\Tests\unit\CalDAV\Reminder\Backend)
+ ✔ Clean reminders for event
+ ✔ Clean reminders for calendar
+ ✔ Remove reminder
+ ✔ Get reminders to process
+ ✔ Get reminders to process returns simultaneous reminders of different events
+ ✔ Get all scheduled reminders for event
+ ✔ Insert reminder
+ ✔ Update reminder
+ ✔ Is reminder muted for principal uses calendar column for owner
+ ✔ Is reminder muted for principal is false for sharee without property
+ ✔ Is reminder muted for principal reads sharee property override
+
+Email Provider (OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\EmailProvider)
+ ✔ Send without attendees
+ ✔ Send with attendees when owner is organizer
+ ✔ Send with attendees when owner is attendee
+
+Notification Provider Manager (OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProviderManager)
+ ✔ Get provider for unknown type
+ ✔ Get provider for un registered type
+ ✔ Get provider
+ ✔ Register provider
+ ✔ Register bad provider
+ ✔ Has provider
+
+Notifier (OCA\DAV\Tests\unit\CalDAV\Reminder\Notifier)
+ ✔ Get id
+ ✔ Get name
+ ✔ Prepare wrong app
+ ✔ Prepare wrong subject
+ ✔ Prepare with data set #0
+ ✔ Prepare with data set #1
+ ✔ Passed event
+
+Push Provider (OCA\DAV\Tests\unit\CalDAV\Reminder\NotificationProvider\PushProvider)
+ ✔ Notification type
+ ✔ Not send
+ ✔ Send
+
+Reminder Service (OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderService)
+ ✔ On calendar object delete
+ ✔ On calendar object create single entry
+ ✔ On calendar object create no dtstart
+ ✔ On calendar object create single entry with repeat
+ ✔ On calendar object create repeat is bounded with data set "repeat without duration"
+ ✔ On calendar object create repeat is bounded with data set "huge repeat with duration"
+ ✔ On calendar object create repeat is bounded with data set "repeat above the limit"
+ ✔ On calendar object create repeat is bounded with data set "repeat at the limit"
+ ✔ On calendar object create repeat is bounded with data set "duration without repeat"
+ ✔ On calendar object create recurring entry
+ ✔ On calendar object create empty
+ ✔ On calendar object create all day with null timezone
+ ✔ On calendar object create all day with blank timezone
+ ✔ On calendar object create all day with timezone
+ ✔ On calendar object create recurring entry with repeat
+ ✔ On calendar object create preserves explicit alarm time zone with data set "UTC start"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "UTC TZID"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "Etc/UTC TZID"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "UTC end"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "UTC duration"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "absolute UTC trigger"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "floating start"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "floating end"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "UTC start floating end"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "floating start UTC end"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "floating duration"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "all-day start"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "explicit event timezone"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "Windows event timezone"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "expired UTC alarm"
+ ✘ On calendar object create preserves explicit alarm time zone with data set "floating recurrence exception"
+   │
+   │ Expectation failed for method name is "insertReminder" when invoked 1 time.
+   │ Method was expected to be called 1 time, actually called 0 times.
+
+   │
+ ✔ On calendar object create preserves explicit alarm time zone with data set "expired floating master"
+ ✘ On calendar object create preserves explicit alarm time zone with data set "expired floating exception"
+   │
+   │ OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', true, 1675501200, true, '405a575ec64330c104bce3e3101b39fe', '1747f4a6c4c9e8a42a82bc23b6b6b0fe', 'DISPLAY', true, 1675490400, false): int was not expected to be called.
+   │
+   │ /opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:451
+   │ /opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:258
+   │ /opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:656
+   │
+ ✔ On calendar object create preserves explicit alarm time zone with data set "expired UTC exception"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "Europe/Kiev"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "Customized Time Zone"
+ ✔ On calendar object create preserves explicit alarm time zone with data set "Unresolvable Time Zone"
+ ✔ Process reminders preserves recurring alarm time zone with data set "floating occurrence"
+ ✔ Process reminders preserves recurring alarm time zone with data set "UTC occurrence"
+ ✔ Process reminders preserves recurring alarm time zone with data set "expired UTC occurrence"
+ ✔ Process reminders preserves recurring alarm time zone with data set "explicit event timezone"
+ ✔ Process reminders preserves recurring alarm time zone with data set "unresolved timezone"
+ ✔ Process reminders preserves recurring alarm time zone with data set "custom timezone"
+ ✔ On calendar object create with event timezone and calendar timezone
+ ✔ Process reminders
+ ✔ Process reminders skips muted recipient
+ ✔ Process reminders recipients by classification with data set "public"
+ ✔ Process reminders recipients by classification with data set "confidential"
+ ✔ Process reminders recipients by classification with data set "private"
+ ✔ Process reminders continues after failing reminder
+ ✔ Process reminders outdated with data set "event ended a day ago"
+ ✔ Process reminders outdated with data set "event ended more than a day ago"
+ ✔ Process reminders outdated with data set "due a day ago, after the event ended"
+ ✔ Process reminders outdated with data set "due more than a day ago, after the event ended"
+ ✔ Process reminders outdated with data set "occurrence has not ended yet"
+ ✔ Process reminders outdated with data set "event in its own timezone without an end"
+ ✔ Process reminders outdated with data set "all-day event without an end"
+ ✔ Process reminders reschedules outdated occurrence
+
+FAILURES!
+Tests: 91, Assertions: 779, Failures: 2.

@@ -1,0 +1,35 @@
+$ php -d memory_limit=512M lib/composer/bin/phpunit --fail-on-warning --fail-on-risky --colors=never --testdox --log-junit /opt/reviewer/evidence/additional-upstream.xml -c tests/phpunit-autotest.xml --filter EXPERIMENT apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php
+PHPUnit 11.5.56 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: /opt/reviewer/server/tests/phpunit-autotest.xml
+
+.FF                                                                 3 / 3 (100%)
+
+Time: 00:00.054, Memory: 34.50 MB
+
+Reminder Service (OCA\DAV\Tests\unit\CalDAV\Reminder\ReminderService)
+ ✔ On calendar object create preserves explicit alarm time zone with data set "EXPERIMENT Outlook FLE"
+ ✘ On calendar object create preserves explicit alarm time zone with data set "EXPERIMENT zoned start floating end"
+   │
+   │ Expectation failed for method name is "insertReminder" when invoked 1 time
+   │ Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675497600, false, 'e55f501a53743569b48f6a123ca7061c', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675544400, false): int does not match expected value.
+   │ Failed asserting that 1675544400 matches expected 1675540800.
+   │
+   │ /opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+   │ /opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+   │ /opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:660
+   │
+ ✘ On calendar object create preserves explicit alarm time zone with data set "EXPERIMENT floating start zoned end"
+   │
+   │ Expectation failed for method name is "insertReminder" when invoked 1 time
+   │ Parameter 10 for invocation OCA\DAV\CalDAV\Reminder\Backend::insertReminder(1337, 42, 'timezone-test', false, 1675501200, false, 'c70950da50ed9beeee8a41a00c72e028', '57d139cf3137b3b1ceb585eec10529b6', 'DISPLAY', true, 1675537200, false): int does not match expected value.
+   │ Failed asserting that 1675537200 matches expected 1675497600.
+   │
+   │ /opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:473
+   │ /opt/reviewer/server/apps/dav/lib/CalDAV/Reminder/ReminderService.php:342
+   │ /opt/reviewer/server/apps/dav/tests/unit/CalDAV/Reminder/ReminderServiceTest.php:660
+   │
+
+FAILURES!
+Tests: 3, Assertions: 35, Failures: 2.

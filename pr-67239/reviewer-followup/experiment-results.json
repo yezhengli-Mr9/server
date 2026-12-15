@@ -1,0 +1,2810 @@
+[
+  {
+    "name": "committed-pr",
+    "exit": 0,
+    "cases": [
+      {
+        "name": "testCleanRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testCleanRemindersForCalendar",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRemoveReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcess",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetAllScheduledRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testInsertReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testUpdateReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalUsesCalendarColumnForOwner",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalReadsShareePropertyOverride",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithoutAttendees",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsOrganizer",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsAttendee",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnknownType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnRegisteredType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterBadProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testHasProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetId",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetName",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongApp",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongSubject",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #0",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #1",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPassedEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectDelete",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateNoDtstart",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat without duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"huge repeat with duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat above the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat at the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"duration without repeat\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateEmpty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithNullTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithBlankTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Etc/UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"absolute UTC trigger\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"all-day start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Windows event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC alarm\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating recurrence exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating master\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Europe/Kiev\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Customized Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Unresolvable Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"floating occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"expired UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"unresolved timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"custom timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessReminders",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersSkipsMutedRecipient",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"public\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"confidential\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"private\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersContinuesAfterFailingReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended more than a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due more than a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"occurrence has not ended yet\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event in its own timezone without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"all-day event without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersReschedulesOutdatedOccurrence",
+        "failed": false,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "mutation-exception-filter",
+    "exit": 1,
+    "cases": [
+      {
+        "name": "testCleanRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testCleanRemindersForCalendar",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRemoveReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcess",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetAllScheduledRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testInsertReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testUpdateReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalUsesCalendarColumnForOwner",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalReadsShareePropertyOverride",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithoutAttendees",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsOrganizer",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsAttendee",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnknownType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnRegisteredType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterBadProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testHasProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetId",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetName",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongApp",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongSubject",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #0",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #1",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPassedEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectDelete",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateNoDtstart",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat without duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"huge repeat with duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat above the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat at the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"duration without repeat\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateEmpty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithNullTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithBlankTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Etc/UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"absolute UTC trigger\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"all-day start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Windows event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC alarm\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating recurrence exception\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating master\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating exception\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Europe/Kiev\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Customized Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Unresolvable Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"floating occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"expired UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"unresolved timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"custom timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessReminders",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersSkipsMutedRecipient",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"public\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"confidential\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"private\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersContinuesAfterFailingReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended more than a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due more than a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"occurrence has not ended yet\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event in its own timezone without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"all-day event without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersReschedulesOutdatedOccurrence",
+        "failed": false,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "mutation-master-filter",
+    "exit": 1,
+    "cases": [
+      {
+        "name": "testCleanRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testCleanRemindersForCalendar",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRemoveReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcess",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetAllScheduledRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testInsertReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testUpdateReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalUsesCalendarColumnForOwner",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalReadsShareePropertyOverride",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithoutAttendees",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsOrganizer",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsAttendee",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnknownType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnRegisteredType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterBadProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testHasProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetId",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetName",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongApp",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongSubject",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #0",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #1",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPassedEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectDelete",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateNoDtstart",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat without duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"huge repeat with duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat above the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat at the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"duration without repeat\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateEmpty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithNullTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithBlankTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Etc/UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"absolute UTC trigger\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"all-day start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Windows event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC alarm\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating recurrence exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating master\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Europe/Kiev\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Customized Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Unresolvable Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"floating occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"expired UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"unresolved timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"custom timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessReminders",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersSkipsMutedRecipient",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"public\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"confidential\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"private\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersContinuesAfterFailingReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended more than a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due more than a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"occurrence has not ended yet\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event in its own timezone without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"all-day event without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersReschedulesOutdatedOccurrence",
+        "failed": false,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "mutation-next-filter",
+    "exit": 1,
+    "cases": [
+      {
+        "name": "testCleanRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testCleanRemindersForCalendar",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRemoveReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcess",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetAllScheduledRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testInsertReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testUpdateReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalUsesCalendarColumnForOwner",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalReadsShareePropertyOverride",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithoutAttendees",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsOrganizer",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsAttendee",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnknownType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnRegisteredType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterBadProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testHasProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetId",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetName",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongApp",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongSubject",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #0",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #1",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPassedEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectDelete",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateNoDtstart",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat without duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"huge repeat with duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat above the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat at the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"duration without repeat\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateEmpty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithNullTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithBlankTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Etc/UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"absolute UTC trigger\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"all-day start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Windows event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC alarm\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating recurrence exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating master\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Europe/Kiev\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Customized Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Unresolvable Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"floating occurrence\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"expired UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"unresolved timezone\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"custom timezone\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessReminders",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersSkipsMutedRecipient",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"public\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"confidential\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"private\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersContinuesAfterFailingReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended more than a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due more than a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"occurrence has not ended yet\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event in its own timezone without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"all-day event without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersReschedulesOutdatedOccurrence",
+        "failed": false,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "upstream-service",
+    "exit": 1,
+    "cases": [
+      {
+        "name": "testCleanRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testCleanRemindersForCalendar",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRemoveReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcess",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetAllScheduledRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testInsertReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testUpdateReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalUsesCalendarColumnForOwner",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalReadsShareePropertyOverride",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithoutAttendees",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsOrganizer",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsAttendee",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnknownType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnRegisteredType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterBadProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testHasProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetId",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetName",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongApp",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongSubject",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #0",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #1",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPassedEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectDelete",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateNoDtstart",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat without duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"huge repeat with duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat above the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat at the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"duration without repeat\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateEmpty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithNullTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithBlankTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC TZID\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Etc/UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC end\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC duration\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"absolute UTC trigger\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start UTC end\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"all-day start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Windows event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC alarm\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating recurrence exception\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating master\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating exception\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Europe/Kiev\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Customized Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Unresolvable Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"floating occurrence\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"UTC occurrence\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"expired UTC occurrence\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"unresolved timezone\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"custom timezone\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessReminders",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersSkipsMutedRecipient",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"public\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"confidential\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"private\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersContinuesAfterFailingReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended more than a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due more than a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"occurrence has not ended yet\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event in its own timezone without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"all-day event without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersReschedulesOutdatedOccurrence",
+        "failed": false,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "additional-experiments",
+    "exit": 1,
+    "cases": [
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"EXPERIMENT Outlook FLE\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"EXPERIMENT zoned start floating end\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"EXPERIMENT floating start zoned end\"",
+        "failed": true,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "additional-upstream",
+    "exit": 1,
+    "cases": [
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"EXPERIMENT Outlook FLE\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"EXPERIMENT zoned start floating end\"",
+        "failed": true,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"EXPERIMENT floating start zoned end\"",
+        "failed": true,
+        "error": false
+      }
+    ]
+  },
+  {
+    "name": "restored-pr",
+    "exit": 0,
+    "cases": [
+      {
+        "name": "testCleanRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testCleanRemindersForCalendar",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRemoveReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcess",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetAllScheduledRemindersForEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testInsertReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testUpdateReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalUsesCalendarColumnForOwner",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testIsReminderMutedForPrincipalReadsShareePropertyOverride",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithoutAttendees",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsOrganizer",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSendWithAttendeesWhenOwnerIsAttendee",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotificationType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testNotSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testSend",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnknownType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProviderForUnRegisteredType",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testRegisterBadProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testHasProvider",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetId",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testGetName",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongApp",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepareWrongSubject",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #0",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPrepare with data set #1",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testPassedEvent",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectDelete",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateNoDtstart",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateSingleEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat without duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"huge repeat with duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat above the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"repeat at the limit\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRepeatIsBounded with data set \"duration without repeat\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntry",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateEmpty",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithNullTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithBlankTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateAllDayWithTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateRecurringEntryWithRepeat",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Etc/UTC TZID\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"absolute UTC trigger\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"UTC start floating end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating start UTC end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating duration\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"all-day start\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Windows event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC alarm\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"floating recurrence exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating master\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired floating exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"expired UTC exception\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Europe/Kiev\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Customized Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set \"Unresolvable Time Zone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"floating occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"expired UTC occurrence\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"explicit event timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"unresolved timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersPreservesRecurringAlarmTimeZone with data set \"custom timezone\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessReminders",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersSkipsMutedRecipient",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"public\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"confidential\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersRecipientsByClassification with data set \"private\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersContinuesAfterFailingReminder",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event ended more than a day ago\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"due more than a day ago, after the event ended\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"occurrence has not ended yet\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"event in its own timezone without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersOutdated with data set \"all-day event without an end\"",
+        "failed": false,
+        "error": false
+      },
+      {
+        "name": "testProcessRemindersReschedulesOutdatedOccurrence",
+        "failed": false,
+        "error": false
+      }
+    ]
+  }
+]

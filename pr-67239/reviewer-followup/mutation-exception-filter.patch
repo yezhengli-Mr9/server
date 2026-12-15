@@ -1,0 +1,4 @@
+Filtering-only experiment, not a PR change.
+Anchor: foreach ($recurrenceExceptions as $recurrenceException)
+- $diff = $now->diff($triggerTime);
++ $diff = $now->diff($valarm->getEffectiveTriggerTime());

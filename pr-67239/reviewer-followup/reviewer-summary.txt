@@ -1,0 +1,131 @@
+Reviewer verification for nextcloud/server#67239
+PR revision f0f0053f94e41c30db7dd6ad68a905dd858c128c
+Before service 905defa66c7f099d2c58a2fbacdaf65b949d9f1b
+The additional EXPERIMENT cases are temporary experiments, NOT committed PR tests.
+Filter mutations change only the comparison used for expiry filtering; corrected storage remains unchanged.
+
+committed-pr: exit=0; cases=91; failed=0; errors=0
+  PASS: testCleanRemindersForEvent
+  PASS: testCleanRemindersForCalendar
+  PASS: testRemoveReminder
+  PASS: testGetRemindersToProcess
+  PASS: testGetRemindersToProcessReturnsSimultaneousRemindersOfDifferentEvents
+  PASS: testGetAllScheduledRemindersForEvent
+  PASS: testInsertReminder
+  PASS: testUpdateReminder
+  PASS: testIsReminderMutedForPrincipalUsesCalendarColumnForOwner
+  PASS: testIsReminderMutedForPrincipalIsFalseForShareeWithoutProperty
+  PASS: testIsReminderMutedForPrincipalReadsShareePropertyOverride
+  PASS: testNotSend
+  PASS: testSend
+  PASS: testNotificationType
+  PASS: testSendWithoutAttendees
+  PASS: testSendWithAttendeesWhenOwnerIsOrganizer
+  PASS: testSendWithAttendeesWhenOwnerIsAttendee
+  PASS: testNotificationType
+  PASS: testNotSend
+  PASS: testSend
+  PASS: testGetProviderForUnknownType
+  PASS: testGetProviderForUnRegisteredType
+  PASS: testGetProvider
+  PASS: testRegisterProvider
+  PASS: testRegisterBadProvider
+  PASS: testHasProvider
+  PASS: testGetId
+  PASS: testGetName
+  PASS: testPrepareWrongApp
+  PASS: testPrepareWrongSubject
+  PASS: testPrepare with data set #0
+  PASS: testPrepare with data set #1
+  PASS: testPassedEvent
+  PASS: testOnCalendarObjectDelete
+  PASS: testOnCalendarObjectCreateSingleEntry
+  PASS: testOnCalendarObjectCreateNoDtstart
+  PASS: testOnCalendarObjectCreateSingleEntryWithRepeat
+  PASS: testOnCalendarObjectCreateRepeatIsBounded with data set "repeat without duration"
+  PASS: testOnCalendarObjectCreateRepeatIsBounded with data set "huge repeat with duration"
+  PASS: testOnCalendarObjectCreateRepeatIsBounded with data set "repeat above the limit"
+  PASS: testOnCalendarObjectCreateRepeatIsBounded with data set "repeat at the limit"
+  PASS: testOnCalendarObjectCreateRepeatIsBounded with data set "duration without repeat"
+  PASS: testOnCalendarObjectCreateRecurringEntry
+  PASS: testOnCalendarObjectCreateEmpty
+  PASS: testOnCalendarObjectCreateAllDayWithNullTimezone
+  PASS: testOnCalendarObjectCreateAllDayWithBlankTimezone
+  PASS: testOnCalendarObjectCreateAllDayWithTimezone
+  PASS: testOnCalendarObjectCreateRecurringEntryWithRepeat
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC start"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC TZID"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "Etc/UTC TZID"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC end"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC duration"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "absolute UTC trigger"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating start"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating end"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC start floating end"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating start UTC end"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating duration"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "all-day start"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "explicit event timezone"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "Windows event timezone"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired UTC alarm"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating recurrence exception"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating master"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating exception"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired UTC exception"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "Europe/Kiev"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "Customized Time Zone"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "Unresolvable Time Zone"
+  PASS: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "floating occurrence"
+  PASS: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "UTC occurrence"
+  PASS: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "expired UTC occurrence"
+  PASS: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "explicit event timezone"
+  PASS: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "unresolved timezone"
+  PASS: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "custom timezone"
+  PASS: testOnCalendarObjectCreateWithEventTimezoneAndCalendarTimezone
+  PASS: testProcessReminders
+  PASS: testProcessRemindersSkipsMutedRecipient
+  PASS: testProcessRemindersRecipientsByClassification with data set "public"
+  PASS: testProcessRemindersRecipientsByClassification with data set "confidential"
+  PASS: testProcessRemindersRecipientsByClassification with data set "private"
+  PASS: testProcessRemindersContinuesAfterFailingReminder
+  PASS: testProcessRemindersOutdated with data set "event ended a day ago"
+  PASS: testProcessRemindersOutdated with data set "event ended more than a day ago"
+  PASS: testProcessRemindersOutdated with data set "due a day ago, after the event ended"
+  PASS: testProcessRemindersOutdated with data set "due more than a day ago, after the event ended"
+  PASS: testProcessRemindersOutdated with data set "occurrence has not ended yet"
+  PASS: testProcessRemindersOutdated with data set "event in its own timezone without an end"
+  PASS: testProcessRemindersOutdated with data set "all-day event without an end"
+  PASS: testProcessRemindersReschedulesOutdatedOccurrence
+mutation-exception-filter: exit=1; cases=91; failed=2; errors=0
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating recurrence exception"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating exception"
+mutation-master-filter: exit=1; cases=91; failed=1; errors=0
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating master"
+mutation-next-filter: exit=1; cases=91; failed=3; errors=0
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "floating occurrence"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "unresolved timezone"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "custom timezone"
+upstream-service: exit=1; cases=91; failed=14; errors=0
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC start"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC TZID"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC end"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "UTC duration"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "absolute UTC trigger"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating start UTC end"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired UTC alarm"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "floating recurrence exception"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "expired floating exception"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "floating occurrence"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "UTC occurrence"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "expired UTC occurrence"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "unresolved timezone"
+  FAILED: testProcessRemindersPreservesRecurringAlarmTimeZone with data set "custom timezone"
+additional-experiments: exit=1; cases=3; failed=2; errors=0
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "EXPERIMENT zoned start floating end"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "EXPERIMENT floating start zoned end"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "EXPERIMENT Outlook FLE"
+additional-upstream: exit=1; cases=3; failed=2; errors=0
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "EXPERIMENT zoned start floating end"
+  FAILED: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "EXPERIMENT floating start zoned end"
+  PASS: testOnCalendarObjectCreatePreservesExplicitAlarmTimeZone with data set "EXPERIMENT Outlook FLE"
+restored-pr: exit=0; cases=91; failed=0; errors=0
